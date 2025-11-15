@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login - UgWasteWatch</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- Google Fonts for Professional Typography -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Styles for Enhanced Professionalism -->
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      }
+      .card-shadow {
+        box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.2),
+          0 10px 20px -5px rgba(0, 0, 0, 0.1);
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        transition: all 0.3s ease;
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(79, 70, 229, 0.3);
+      }
+      .input-focus {
+        transition: all 0.2s ease;
+      }
+      .input-focus:focus {
+        border-color: #4f46e5;
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+      }
+    </style>
+  </head>
+
+  <body class="flex items-center justify-center min-h-screen p-4">
+    <!-- Login Card -->
+    <div class="bg-white p-10 rounded-2xl card-shadow max-w-md w-full">
+      <!-- Header with Branding -->
+      <div class="text-center mb-8">
+        <div class="flex items-center justify-center space-x-3 mb-4">
+          <i data-lucide="trash-2" class="w-10 h-10 text-indigo-600"></i>
+          <h1 class="text-3xl font-bold text-gray-900">UgWasteWatch</h1>
+        </div>
+        <h2 class="text-xl font-semibold text-gray-700">Admin Login</h2>
+        <p class="text-sm text-gray-500 mt-1">
+          Secure access to the admin dashboard
+        </p>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="space-y-6">
+        <div>
+          <label
+            for="email"
+            class="block mb-2 font-medium text-gray-700 flex items-center space-x-2"
+          >
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>Email Address</span>
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="Enter your email"
+            class="w-full border border-gray-300 p-3 rounded-lg input-focus focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+          />
+        </div>
+
+        <div>
+          <label
+            for="password"
+            class="block mb-2 font-medium text-gray-700 flex items-center space-x-2"
+          >
+            <i data-lucide="lock" class="w-4 h-4"></i>
+            <span>Password</span>
+          </label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            placeholder="Enter your password"
+            class="w-full border border-gray-300 p-3 rounded-lg input-focus focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+          />
+        </div>
+
+        <!-- Error Message Area -->
+        <div
+          id="errorMessage"
+          class="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg hidden flex items-center space-x-2"
+          role="alert"
+        >
+          <i data-lucide="alert-circle" class="w-5 h-5"></i>
+          <span class="block"
+            >Invalid email or password. Please try again.</span
+          >
+        </div>
+
+        <!-- Submit Button -->
+        <button
+          type="submit"
+          class="btn-primary text-white font-semibold py-3 px-6 rounded-lg shadow-lg hover:shadow-xl w-full flex items-center justify-center space-x-2"
+        >
+          <i data-lucide="log-in" class="w-5 h-5"></i>
+          <span>Sign In</span>
+        </button>
+      </form>
+
+      <!-- Footer Note -->
+      <div class="text-center mt-6">
+        <p class="text-sm text-gray-500">
+          Forgot password? Contact system admin.
+        </p>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../js/admin.js"></script>
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
